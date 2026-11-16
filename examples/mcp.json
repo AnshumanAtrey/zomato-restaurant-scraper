@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "zomato-restaurant-scraper": {
+      "url": "https://mcp.apify.com?tools=anshumanatrey/zomato-restaurant-scraper",
+      "headers": {
+        "Authorization": "Bearer <YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}
