@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run Zomato Restaurant Scraper - City, Cuisine, Contact on Apify and print the dataset rows as JSON.
+# Run Zomato Restaurant Scraper & API - City, Cuisine, Contact on Apify and print the dataset rows as JSON.
 # Needs an Apify API token: https://console.apify.com/settings/integrations
 #   APIFY_TOKEN=... ./run.sh [input.json]
 set -euo pipefail

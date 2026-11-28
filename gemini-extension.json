@@ -1,0 +1,21 @@
+{
+  "name": "zomato-restaurant-scraper",
+  "version": "1.0.0",
+  "description": "Scrape Zomato city pages into restaurant records: name, phone, address, cuisines, rating, cost for two. India, UAE and Southeast Asia cities.",
+  "mcpServers": {
+    "zomato-restaurant-scraper": {
+      "httpUrl": "https://mcp.apify.com?tools=anshumanatrey/zomato-restaurant-scraper",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Apify API token",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true,
+      "description": "From Apify Console, Settings, API & Integrations. Runs bill to this account."
+    }
+  ]
+}

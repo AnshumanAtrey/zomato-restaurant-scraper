@@ -1,4 +1,4 @@
-// Run Zomato Restaurant Scraper - City, Cuisine, Contact on Apify and print each dataset row as JSON.
+// Run Zomato Restaurant Scraper & API - City, Cuisine, Contact on Apify and print each dataset row as JSON.
 //   npm install apify-client
 //   APIFY_TOKEN=... node run.mjs
 import { readFileSync } from 'node:fs';

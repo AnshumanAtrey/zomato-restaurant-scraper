@@ -1,4 +1,4 @@
-# Zomato Restaurant Scraper - City, Cuisine, Contact
+# Zomato Restaurant Scraper & API - City, Cuisine, Contact
 
 > Scrape restaurants from any Zomato city page.
 
