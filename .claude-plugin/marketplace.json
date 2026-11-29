@@ -1,0 +1,14 @@
+{
+  "name": "zomato-restaurant-scraper",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "zomato-restaurant-scraper",
+      "source": "./",
+      "description": "Scrape Zomato city pages into restaurant records: name, phone, address, cuisines, rating, cost for two. India, UAE and Southeast Asia cities."
+    }
+  ]
+}

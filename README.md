@@ -1,9 +1,9 @@
 # Zomato Restaurant Scraper & API - City, Cuisine, Contact
 
-[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-246DFF?style=for-the-badge)](https://apify.com/anshumanatrey/zomato-restaurant-scraper) [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Zomato%20Restaurant%20Scraper&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fzomato-restaurant-scraper) [![API examples](https://img.shields.io/badge/API-examples-24292F?style=for-the-badge)](examples)
+[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-246DFF?style=for-the-badge)](https://apify.com/anshumanatrey/zomato-restaurant-scraper?fpr=free-access) [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Zomato%20Restaurant%20Scraper&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fzomato-restaurant-scraper) [![API examples](https://img.shields.io/badge/API-examples-24292F?style=for-the-badge)](examples)
 
-This repo is the public home of the [Zomato Restaurant Scraper & API - City, Cuisine, Contact](https://apify.com/anshumanatrey/zomato-restaurant-scraper) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
-In Gemini CLI: `gemini extensions install https://github.com/AnshumanAtrey/zomato-restaurant-scraper` (asks for your Apify API token).
+This repo is the public home of the [Zomato Restaurant Scraper & API - City, Cuisine, Contact](https://apify.com/anshumanatrey/zomato-restaurant-scraper?fpr=free-access) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
+In Gemini CLI: `gemini extensions install https://github.com/AnshumanAtrey/zomato-restaurant-scraper` (asks for your Apify API token). Links to apify.com on this page carry a referral code that credits the author.
 
 📦 **Docs and examples:** [github.com/AnshumanAtrey/zomato-restaurant-scraper](https://github.com/AnshumanAtrey/zomato-restaurant-scraper)
 
@@ -12,12 +12,41 @@ Scrape restaurant listings from [Zomato](https://www.zomato.com) by city and cui
 
 Built for B2B sales teams, food-tech researchers, ghost-kitchen operators, lead-gen agencies, and competitor intelligence.
 
-**Use it from an AI assistant:**
+**⚡ Start in 60 seconds**
 
-- **Claude** (claude.ai and the desktop app): [Add Zomato Restaurant Scraper to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Zomato%20Restaurant%20Scraper&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fzomato-restaurant-scraper), click Continue, sign in to Apify, Allow, and ask in plain words.
-- **Claude Code:** `claude mcp add --transport http zomato-restaurant-scraper "https://mcp.apify.com?tools=anshumanatrey/zomato-restaurant-scraper"`, then run `/mcp` to sign in to Apify.
-- **Codex:** `codex mcp add zomato-restaurant-scraper --url "https://mcp.apify.com?tools=anshumanatrey/zomato-restaurant-scraper"`, then `codex mcp login zomato-restaurant-scraper`.
-- **Any other MCP client:** `https://mcp.apify.com?tools=anshumanatrey/zomato-restaurant-scraper`, signed in with Apify or an `Authorization: Bearer <APIFY_TOKEN>` header.
+**[1] → Get a free Apify account:** [Create account](https://apify.com/anshumanatrey/zomato-restaurant-scraper?fpr=free-access) (referral link: it credits this actor's author and costs you nothing). $5 of free usage every month, no card.
+
+**[2] → Connect it to your AI**, signed in with that same Apify account.
+
+One click:
+
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Zomato%20Restaurant%20Scraper&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fzomato-restaurant-scraper) [![Add to Cursor](https://img.shields.io/badge/Add_to-Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)](https://cursor.com/en/install-mcp?name=zomato-restaurant-scraper&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS96b21hdG8tcmVzdGF1cmFudC1zY3JhcGVyIn0%3D) [![Add to LM Studio](https://img.shields.io/badge/Add_to-LM_Studio-4338CA?style=for-the-badge&logo=lmstudio&logoColor=white)](https://lmstudio.ai/install-mcp?name=zomato-restaurant-scraper&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS96b21hdG8tcmVzdGF1cmFudC1zY3JhcGVyIn0%3D) [![Add to Kiro](https://img.shields.io/badge/Add_to-Kiro-7C3AED?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTEyIDIuNWE3LjUgNy41IDAgMCAwLTcuNSA3LjV2MTAuNmwyLjUtMS42IDIuNSAxLjYgMi41LTEuNiAyLjUgMS42IDIuNS0xLjYgMi41IDEuNlYxMEE3LjUgNy41IDAgMCAwIDEyIDIuNXpNOS4zIDExLjVhMS4zIDEuMyAwIDEgMSAwLTIuNiAxLjMgMS4zIDAgMCAxIDAgMi42em01LjQgMGExLjMgMS4zIDAgMSAxIDAtMi42IDEuMyAxLjMgMCAwIDEgMCAyLjZ6IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg%3D%3D&logoColor=white)](https://kiro.dev/launch/mcp/add?name=zomato-restaurant-scraper&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fzomato-restaurant-scraper%22%7D)
+
+One command:
+
+- ![Claude Code](https://img.shields.io/badge/Claude_Code-1_command-1F1A17?style=for-the-badge&logo=claude&logoColor=D97757) `/plugin install zomato-restaurant-scraper --marketplace AnshumanAtrey/zomato-restaurant-scraper` (the tool plus a skill with the plan below), or `claude mcp add --transport http zomato-restaurant-scraper "https://mcp.apify.com?tools=anshumanatrey/zomato-restaurant-scraper"`; then run `/mcp` to sign in
+- ![Codex](https://img.shields.io/badge/Codex-1_command-111111?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTQgNmw2IDYtNiA2IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPHBhdGggZD0iTTEyLjUgMThoNy41IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8%2BPC9zdmc%2B&logoColor=white) `codex mcp add zomato-restaurant-scraper --url "https://mcp.apify.com?tools=anshumanatrey/zomato-restaurant-scraper"`, then `codex mcp login zomato-restaurant-scraper`
+- ![VS Code](https://img.shields.io/badge/VS_Code-1_command-0078D4?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTE3LjUgMi41IDkgMTAuMyA0LjcgNyAzIDcuOXY4LjJsMS43LjlMOSAxMy43bDguNSA3LjggMy41LTEuN1Y0LjJ6TTUgMTQuOVY5LjFsMyAyLjl6bTEyLjMgMS44TDEyIDEybDUuMy00Ljd6IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg%3D%3D&logoColor=white) `code --add-mcp '{"name":"zomato-restaurant-scraper","type":"http","url":"https://mcp.apify.com?tools=anshumanatrey/zomato-restaurant-scraper"}'`, then start it from MCP: List Servers and sign in
+- ![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-1_command-1A56DB?style=for-the-badge&logo=googlegemini&logoColor=white) `gemini extensions install https://github.com/AnshumanAtrey/zomato-restaurant-scraper`
+
+By hand:
+
+- **Claude**, if the button opens Connectors without a form: Add → Add custom connector → paste the URL below → Add → sign in to Apify
+- ![ChatGPT](https://img.shields.io/badge/Add_to-ChatGPT-0F0F0F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTQgNS41QTIuNSAyLjUgMCAwIDEgNi41IDNoMTFBMi41IDIuNSAwIDAgMSAyMCA1LjV2OGEyLjUgMi41IDAgMCAxLTIuNSAyLjVIMTBsLTUgNHYtNC4yQTIuNSAyLjUgMCAwIDEgNCAxMy41eiIgZmlsbD0id2hpdGUiLz48L3N2Zz4%3D&logoColor=white) Plugins → Add → Add custom MCP server → paste the URL below, OAuth → tick "I understand" → Create as a plugin → sign in to Apify (a work account may need its admin to allow custom servers)
+- ![Perplexity](https://img.shields.io/badge/Add_to-Perplexity-1A7F8E?style=for-the-badge&logo=perplexity&logoColor=white) Computer → Plugins → Add custom → Import plugin from GitHub → paste `https://github.com/AnshumanAtrey/zomato-restaurant-scraper` → sign in to Apify
+- **Any other AI app:** add a remote MCP server with `https://mcp.apify.com?tools=anshumanatrey/zomato-restaurant-scraper`
+- **Apify AI or Apify's MCP server:** ask for `anshumanatrey/zomato-restaurant-scraper` by its ID
+
+**[3] → Paste this prompt**:
+
+```text
+Find restaurants in a city with Zomato Restaurant Scraper (anshumanatrey/zomato-restaurant-scraper).
+1. Ask me for the city, the kind of listing and the cuisine, and confirm.
+2. Run ONE scrape. No test runs, no repeats.
+3. Fetch every restaurant the run returns, not just the first page, and show them all: I pay for each one. For each: name, cuisine, rating, cost for two, address, phone and link.
+```
+
+🛠 Something off? [Open an issue](https://apify.com/anshumanatrey/zomato-restaurant-scraper/issues/open?fpr=free-access) → we reply within hours.
 
 ## Quick start
 
@@ -174,16 +203,16 @@ Plus one `summary` record per run:
 
 Enrich your restaurant lead lists with deeper intel:
 
-- **[Holehe Email OSINT](https://apify.com/anshumanatrey/holehe-email-osint)**: After scraping restaurant emails from their websites, check which platforms each restaurant owner is on
-- **[NetIntel](https://apify.com/anshumanatrey/netintel)**: WHOIS, DNS, SSL, GeoIP of each restaurant's website
-- **[Social Analyzer](https://apify.com/anshumanatrey/social-analyzer)**: Find a restaurant brand's social media presence across 900+ platforms
-- **[theHarvester](https://apify.com/anshumanatrey/theharvester-osint)**: Discover all subdomains + emails for a restaurant chain's primary domain
-- **[nmap](https://apify.com/anshumanatrey/nmap-scanner)**: Network recon (for IT/security workflows, not lead-gen)
-- **[Bug Bounty Finder](https://apify.com/anshumanatrey/bug-bounty-finder)**: Audit a restaurant chain's disclosure-program coverage
+- **[Holehe Email OSINT](https://apify.com/anshumanatrey/holehe-email-osint?fpr=free-access)**: After scraping restaurant emails from their websites, check which platforms each restaurant owner is on
+- **[NetIntel](https://apify.com/anshumanatrey/netintel?fpr=free-access)**: WHOIS, DNS, SSL, GeoIP of each restaurant's website
+- **[Social Analyzer](https://apify.com/anshumanatrey/social-analyzer?fpr=free-access)**: Find a restaurant brand's social media presence across 900+ platforms
+- **[theHarvester](https://apify.com/anshumanatrey/theharvester-osint?fpr=free-access)**: Discover all subdomains + emails for a restaurant chain's primary domain
+- **[nmap](https://apify.com/anshumanatrey/nmap-scanner?fpr=free-access)**: Network recon (for IT/security workflows, not lead-gen)
+- **[Bug Bounty Finder](https://apify.com/anshumanatrey/bug-bounty-finder?fpr=free-access)**: Audit a restaurant chain's disclosure-program coverage
 
 ## Credits
 
-Built by [Anshuman Atrey](https://apify.com/anshumanatrey) using Apify SDK, Crawlee, Puppeteer, and Cheerio.
+Built by [Anshuman Atrey](https://apify.com/anshumanatrey?fpr=free-access) using Apify SDK, Crawlee, Puppeteer, and Cheerio.
 
 ## Disclaimer
 

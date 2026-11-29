@@ -1,0 +1,13 @@
+{
+  "name": "zomato-restaurant-scraper",
+  "displayName": "Zomato Restaurant Scraper & API - City, Cuisine, Contact",
+  "description": "Scrape Zomato city pages into restaurant records: name, phone, address, cuisines, rating, cost for two. India, UAE and Southeast Asia cities.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "homepage": "https://apify.com/anshumanatrey/zomato-restaurant-scraper",
+  "repository": "https://github.com/AnshumanAtrey/zomato-restaurant-scraper",
+  "license": "MIT"
+}
